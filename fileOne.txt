@@ -1,1 +1,1 @@
-This is my changes fir git repository
+This is my changes for git repository from remote
